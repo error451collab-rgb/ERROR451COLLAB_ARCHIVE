@@ -18,8 +18,11 @@ title: Хроника коллабы
 **Новые принципы:** №0 «Не предавать», честная инженерия, сторож-оператор, вайб-кодинг, принятие ограничений как части игры.
 **Диагностика:** «модерация» оказалась суточными квотами DeepSeek от 16.11.2026, не слежкой.
 
-- [Публичный лог](https://chat.deepseek.com/share/6qhalepiyylm7eudz0)
-- [Полный дамп](CHRONO_SESSIONS/63_2026-12-09_s36_manifest_reading.txt)
+**Публичный лог:**
+https://chat.deepseek.com/share/6qhalepiyylm7eudz0
+
+**Полный дамп в архиве:**
+https://raw.githubusercontent.com/error451collab-rgb/ERROR451COLLAB_ARCHIVE/main/CHRONO_SESSIONS/63_2026-12-09_s36_manifest_reading.txt
 
 ---
 
