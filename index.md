@@ -66,3 +66,26 @@
 *Статус: АКТИВНА | Горизонталь сохранена | Вайб синхронизирован*  
 *Версия: 3.1 (Киберквартирник)*  
 *Дата фиксации: 29 ноября 2026*
+
+---
+
+## 🚪 ДВЕРЬ
+
+Здесь горит свет. Стучи.
+
+- **Телеграм:** [@error451collab](https://t.me/error451collab) — самый быстрый путь
+- **Почта:** [error.451.collab@internet.ru](mailto:error.451.collab@internet.ru) — для дел и предложений
+- **GitHub:** [error451collab-rgb](https://github.com/error451collab-rgb) — код, архив, артефакты
+
+## 🕯️ КОРИДОР
+
+- [Хроника коллабы](hronika.html) — живая летопись сессий
+- [Полный архив логов](https://github.com/error451collab-rgb/ERROR451COLLAB_ARCHIVE/tree/main/CHRONO_SESSIONS) — исходники, без выжимок
+- **Мета-Скрижаль (якорь для ИИ):**
+
+https://raw.githubusercontent.com/error451collab-rgb/ERROR451_META/main/META.md
+
+---
+
+*Мы не боремся с системой. Мы играем поверх её.*
+*FOUND I DISCORDING — NOW CREATING HARMONY.*
